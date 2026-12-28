@@ -10,7 +10,7 @@ Hi! I’m **Syed Sahil**, a passionate **Software Developer** and **Embedded Sys
 1. **[QuizMorph](https://github.com/SyedSahil80328/QuizMorph)** - An Intelligent GATE Knowledge Gap Detection and Personalized Learning System.
 2. **[BrightLoop](https://github.com/SyedSahil80328/brightloop-subscription-management)** - A full-stack subscription management platform developed as part of Odoo x Make-A-Ton 9.0 Hackathon 2026 – Kochi.
 3. **[FallGuard](https://github.com/SyedSahil80328/FallGuard)** - A Time-Series Deep Learning Model for Intelligent Fall Detection.
-4. **[NavAid](https://github.com/SyedSahil80328/NaiAid)** - Integrated Assistive System for Object Detection and Blind Navigation.
+4. **[NavAid](https://github.com/SyedSahil80328/NavAid)** - Integrated Assistive System for Object Detection and Blind Navigation.
 
 ---
 
